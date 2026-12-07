@@ -1,0 +1,7 @@
+# start (s)  caption
+0     Deprecated KSP commands are struck through
+1.5   Hover shows the replacement, Quick Fix applies it
+10    Every deprecated command says what to use instead
+16    Hints flag commands not recommended for NKS
+20    Code behind an unset condition is greyed out
+24.5  Set the condition and the other branch greys out
